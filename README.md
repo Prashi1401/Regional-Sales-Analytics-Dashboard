@@ -5,8 +5,10 @@ To create visual representations of sales data using charts and dashboards.
 To develop an interactive dashboard for easier decision-making.
 To study the impact of discounts on sales performance.
 
+<img width="1060" height="392" alt="Screenshot 2026-06-24 081519" src="https://github.com/user-attachments/assets/a2e46bd8-38cb-4330-ba2b-4e1a974123c8" />
 
 
 
 
-"C:\Users\ELCOT\OneDrive\Pictures\Screenshots\Screenshot 2026-06-24 081519.png"
+
+
